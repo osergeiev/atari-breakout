@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #111;
+  color: white;
+  font-family: Verdana, Helvetica, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+#game-root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+#game-canvas {
+  background: black;
+  border: 5px solid white;
+  image-rendering: pixelated;
+  display: block;
+}
+
+#meta {
+  opacity: 0.5;
+  font-size: 0.8rem;
+  user-select: none;
+}
+
+small {
+  color: #ccc;
+}
